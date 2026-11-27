@@ -112,7 +112,7 @@ export default function DashboardAndSafeguards() {
             </div>
 
             {/* Investor Portal Window (Right, overlapping, 6 cols on desktop) */}
-            <div className="md:col-span-6 md:-ml-20 bg-white rounded-3xl shadow-2xl border border-gray-200 overflow-hidden relative z-15 mt-[-40px] md:mt-12">
+            <div className="md:col-span-6 md:-ml-20 bg-white rounded-3xl shadow-2xl border border-gray-200 overflow-hidden relative z-20 mt-0 md:mt-12">
               {/* Window Header */}
               <div className="bg-gray-50 border-b border-gray-100 px-4 py-2.5 flex items-center space-x-2">
                 <div className="flex space-x-1.5">

@@ -116,7 +116,7 @@ export default function Footer() {
 
         {/* Giant Watermark Typography "GWF" */}
         <div className="relative text-center select-none pointer-events-none mt-4 overflow-hidden">
-          <div className="text-[140px] sm:text-[220px] md:text-[300px] font-black tracking-tighter leading-none text-transparent bg-clip-text bg-gradient-to-b from-white/15 to-transparent">
+          <div className="text-[96px] sm:text-[220px] md:text-[300px] font-black tracking-tighter leading-none text-transparent bg-clip-text bg-gradient-to-b from-white/15 to-transparent">
             GWF
           </div>
         </div>

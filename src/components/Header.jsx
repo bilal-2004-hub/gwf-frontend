@@ -41,7 +41,7 @@ export default function Header() {
             </Link>
 
             {/* Desktop Navigation Links */}
-            <nav className="hidden md:flex items-center space-x-8">
+            <nav className="hidden lg:flex items-center space-x-8">
               <Link
                 to="/how-it-works"
                 className={`text-[14px] font-semibold transition-all px-3 py-1.5 rounded-full ${
@@ -165,7 +165,7 @@ export default function Header() {
             </div>
 
             {/* Mobile menu button */}
-            <div className="flex md:hidden items-center space-x-2">
+            <div className="flex lg:hidden items-center space-x-2">
               <button
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
                 className="p-2 rounded-lg text-gray-600 hover:text-gray-900 hover:bg-gray-100 focus:outline-none"
@@ -178,7 +178,7 @@ export default function Header() {
 
         {/* Mobile dropdown drawer */}
         {mobileMenuOpen && (
-          <div className="md:hidden border-t border-gray-100 bg-white px-4 pt-3 pb-6 space-y-3">
+          <div className="lg:hidden border-t border-gray-100 bg-white px-4 pt-3 pb-6 space-y-3">
             <Link to="/how-it-works" onClick={() => setMobileMenuOpen(false)} className={`block py-2 text-base font-semibold ${isHowItWorks ? 'text-[#683feb]' : 'text-gray-800'}`}>How It Works</Link>
             <Link to="/apply" onClick={() => setMobileMenuOpen(false)} className={`block py-2 text-base font-semibold ${isApply ? 'text-[#683feb]' : 'text-gray-800'}`}>Apply</Link>
             <Link to="/invest" onClick={() => setMobileMenuOpen(false)} className={`block py-2 text-base font-semibold ${isInvest ? 'text-[#683feb]' : 'text-gray-800'}`}>Invest</Link>
@@ -189,7 +189,32 @@ export default function Header() {
             <Link to="/faqs" onClick={() => setMobileMenuOpen(false)} className={`block py-2 text-base font-semibold ${isFaqs ? 'text-[#683feb]' : 'text-gray-800'}`}>FAQs</Link>
             <Link to="/insights" onClick={() => setMobileMenuOpen(false)} className={`block py-2 text-base font-semibold ${isInsights ? 'text-[#683feb]' : 'text-gray-800'}`}>Insights</Link>
             <Link to="/contact" onClick={() => setMobileMenuOpen(false)} className={`block py-2 text-base font-semibold ${isContact ? 'text-[#683feb]' : 'text-gray-800'}`}>Contact</Link>
-            <div className="pt-4 flex flex-col space-y-2">
+            <div className="pt-4 flex flex-col space-y-3 border-t border-gray-100">
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider">Language</span>
+                <div className="flex items-center bg-[#f3f4f6] p-1 rounded-full text-xs font-semibold">
+                  <button
+                    onClick={() => setCurrentLang('EN')}
+                    className={`px-3 py-1 rounded-full transition-all ${
+                      currentLang === 'EN'
+                        ? 'bg-white text-gray-900 shadow-sm'
+                        : 'text-gray-500 hover:text-gray-900'
+                    }`}
+                  >
+                    EN
+                  </button>
+                  <button
+                    onClick={() => setCurrentLang('UR')}
+                    className={`px-3 py-1 rounded-full font-serif transition-all ${
+                      currentLang === 'UR'
+                        ? 'bg-white text-gray-900 shadow-sm'
+                        : 'text-gray-500 hover:text-gray-900'
+                    }`}
+                  >
+                    اردو
+                  </button>
+                </div>
+              </div>
               <Link to="/login" onClick={() => setMobileMenuOpen(false)} className="w-full text-center py-2.5 rounded-xl border border-gray-200 text-gray-800 font-semibold text-sm">Login</Link>
               <Link to="/apply" onClick={() => setMobileMenuOpen(false)} className="w-full text-center py-2.5 rounded-xl bg-[#683feb] text-white font-semibold text-sm">Register</Link>
             </div>

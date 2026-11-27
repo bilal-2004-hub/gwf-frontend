@@ -23,20 +23,20 @@ export default function FeaturesClarity() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
           
           {/* Card 1: Two funding sources */}
-          <div className="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+          <div className="bg-white rounded-3xl p-5 sm:p-8 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
             {/* Visual element */}
-            <div className="bg-gradient-to-br from-purple-50 to-indigo-50/50 rounded-2xl h-44 flex items-center justify-center p-6 mb-6 relative overflow-hidden">
-              <div className="flex items-center space-x-3">
-                <div className="bg-white px-4 py-2.5 rounded-xl shadow-md border border-gray-100 flex items-center space-x-2">
+            <div className="bg-gradient-to-br from-purple-50 to-indigo-50/50 rounded-2xl min-h-[11rem] sm:h-44 flex items-center justify-center p-4 sm:p-6 mb-6 relative overflow-hidden">
+              <div className="flex flex-wrap sm:flex-nowrap items-center justify-center gap-2 sm:gap-0 sm:space-x-3">
+                <div className="bg-white px-3 sm:px-4 py-2 sm:py-2.5 rounded-xl shadow-md border border-gray-100 flex items-center space-x-2">
                   <span className="w-6 h-6 rounded-lg bg-[#683feb] text-white flex items-center justify-center text-xs">🏛️</span>
-                  <span className="text-xs font-bold text-gray-800">GWF capital</span>
+                  <span className="text-xs font-bold text-gray-800 whitespace-nowrap">GWF capital</span>
                 </div>
-                <div className="w-6 h-0.5 bg-purple-200"></div>
+                <div className="hidden sm:block w-6 h-0.5 bg-purple-200"></div>
                 <div className="w-2.5 h-2.5 rounded-full bg-[#683feb]"></div>
-                <div className="w-6 h-0.5 bg-purple-200"></div>
-                <div className="bg-white px-4 py-2.5 rounded-xl shadow-md border border-gray-100 flex items-center space-x-2">
+                <div className="hidden sm:block w-6 h-0.5 bg-purple-200"></div>
+                <div className="bg-white px-3 sm:px-4 py-2 sm:py-2.5 rounded-xl shadow-md border border-gray-100 flex items-center space-x-2">
                   <span className="w-6 h-6 rounded-lg bg-gray-900 text-white flex items-center justify-center text-xs">👥</span>
-                  <span className="text-xs font-bold text-gray-800">Investor capital</span>
+                  <span className="text-xs font-bold text-gray-800 whitespace-nowrap">Investor capital</span>
                 </div>
               </div>
             </div>
@@ -48,10 +48,10 @@ export default function FeaturesClarity() {
           </div>
 
           {/* Card 2: Transparent fees */}
-          <div className="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+          <div className="bg-white rounded-3xl p-5 sm:p-8 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
             {/* Visual element: Mini fee receipt */}
-            <div className="bg-gradient-to-br from-purple-50 to-indigo-50/50 rounded-2xl h-44 flex items-center justify-center p-6 mb-6">
-              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-3.5 w-60 text-xs">
+            <div className="bg-gradient-to-br from-purple-50 to-indigo-50/50 rounded-2xl h-44 flex items-center justify-center p-4 sm:p-6 mb-6">
+              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-3.5 w-full max-w-[240px] text-xs">
                 <div className="flex justify-between items-center mb-1">
                   <span className="font-bold text-gray-800">Application fee</span>
                   <span className="bg-amber-100 text-amber-700 text-[9px] font-bold px-1.5 py-0.5 rounded">Non-refundable</span>

@@ -37,7 +37,7 @@ export default function TestimonialAndFaq() {
             {currentTestimonial.quote}
           </blockquote>
 
-          <div className="flex items-center justify-between pt-6 border-t border-gray-100">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-gray-100">
             <div className="flex items-center space-x-3">
               <img
                 src={currentTestimonial.avatar}

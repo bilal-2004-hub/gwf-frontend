@@ -333,14 +333,14 @@ export default function ApplicationsPage() {
               <Menu className="w-5 h-5" />
             </button>
             <div>
-              <div className="text-[11px] text-gray-400 font-medium flex items-center space-x-1">
+              <div className="hidden sm:flex text-[11px] text-gray-400 font-medium items-center space-x-1">
                 <Link to="/dashboard" className="hover:text-gray-600">GWF</Link>
                 <span>&gt;</span>
                 <Link to="/dashboard" className="hover:text-gray-600">Super Admin</Link>
                 <span>&gt;</span>
                 <span className="text-gray-600 font-semibold">Applications</span>
               </div>
-              <h2 className="text-lg font-extrabold text-gray-900 tracking-tight leading-none mt-0.5">
+              <h2 className="text-base sm:text-lg font-extrabold text-gray-900 tracking-tight leading-none mt-0.5">
                 Applications
               </h2>
             </div>
@@ -363,9 +363,10 @@ export default function ApplicationsPage() {
             </div>
 
             {/* Sandbox status pill */}
-            <div className="inline-flex items-center space-x-1.5 bg-purple-50 text-[#683feb] border border-purple-100 px-3 py-1 rounded-full text-xs font-semibold">
-              <FlaskConical className="w-3.5 h-3.5" />
-              <span>Sandbox · demo data</span>
+            <div className="inline-flex items-center space-x-1.5 bg-purple-50 text-[#683feb] border border-purple-100 px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold whitespace-nowrap">
+              <FlaskConical className="w-3.5 h-3.5 flex-shrink-0" />
+              <span className="hidden sm:inline">Sandbox · demo data</span>
+              <span className="sm:hidden">Sandbox</span>
             </div>
 
             {/* Notification bell */}
@@ -456,7 +457,7 @@ export default function ApplicationsPage() {
             {/* Filters Bar */}
             <div className="p-4 sm:p-5 border-b border-gray-100 flex flex-wrap items-center gap-3">
               {/* Search Filter */}
-              <div className="relative flex-1 min-w-[200px] sm:min-w-[260px]">
+              <div className="relative flex-1 min-w-full sm:min-w-[260px]">
                 <Search className="w-3.5 h-3.5 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                 <input
                   type="text"
